@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained. Its successor, `Shuttle.Recall.SqlServer.Storage`, is maintained in the [Shuttle.Recall](https://github.com/Shuttle/Shuttle.Recall) mono-repo, in the [`Shuttle.Recall.SqlServer.Storage`](https://github.com/Shuttle/Shuttle.Recall/tree/master/Shuttle.Recall.SqlServer.Storage) folder. Please open issues and pull requests there.
+
 # Sql Server
 
 ```
